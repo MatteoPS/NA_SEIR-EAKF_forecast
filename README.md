@@ -16,6 +16,11 @@ independently. The model is run as a weekly forecasting system on synthetic
 outbreaks and on reported COVID-19 incidence (20 January 2020 – 31 March 2021),
 and scored on epidemic onset week.
 
+<p align="center">
+  <img src="results/00-network/figures/plot_NAR_5070_legend.png" width="100%"
+       alt="Daily work commuting (a) and annual air passenger travel (b) between the 96 locations">
+</p>
+
 ## Requirements
 
 - MATLAB (R2025b used) with the Statistics and Machine Learning and Parallel
@@ -29,11 +34,31 @@ and scored on epidemic onset week.
 - ImageMagick 7 (`magick`) and Ghostscript, for the Figure 1 PNG and the TIFF
   figure files.
 
+## Quick start
+
+The CSV files in `results/` hold the numbers behind the figures, so most figures
+can be redrawn without running the model:
+
+```bash
+git clone https://github.com/MatteoPS/NA_SEIR-EAKF_forecast.git
+cd NA_SEIR-EAKF_forecast
+Rscript install_packages.R
+Rscript src/plotting/plot_air_flow_heatmap.R                 # Figures 2 and S1
+TARGET=onset100 Rscript src/plotting/plot_rel_bars_synth.R   # Figure 3
+TARGET=onset50 Rscript src/plotting/plot_rel_bars_real.R     # Figure 4
+```
+
+Figures S2–S8 are redrawn the same way (commands under [Figures](#figures)).
+Figure 1 also needs the boundary shapefile (see `data/gis/shape/README.md`), and
+Figure 5 needs the forecasts written by `run_pipeline`.
+
 ## Layout
 
 ```
 run_pipeline.m     entry point for the model runs and their scoring
 setup_paths.m      resolves every project path; called by every script
+install_packages.R installs the R packages used by the figure scripts
+requirements.txt   Python packages
 config/            experiments.csv (experiments, realisations, seeds) and the run,
                    truth and group tables
 data/              model inputs (see data/README.md)
@@ -93,10 +118,13 @@ All commands from the repository root. MATLAB lines are run with
 | S6     | `export_flight_scaling` → `Rscript src/plotting/plot_flight_scaling.R` | `results/00-network/figures/flight_scaling.pdf` |
 | S7, S8 | as Figure 4 with `NASEIR_EXPERIMENT=03-real-flight-scaled` | `results/03-real-flight-scaled/figures/rel_bars_real_onset50.pdf`, `_onset100.pdf` |
 
-Each script also writes a PNG next to its PDF. Figures 3–5 and S4–S8 need the
-model output of their experiment (Figures 4, S5, S7 and S8 only its
-`forecast_groups/`). `make_realisation_bars.py` checks that realisation 1,
-scored by `score_realisations`, reproduces the pipeline's own
+Each script also writes a PNG next to its PDF. The R scripts read the CSVs in
+`results/<experiment>/csv/`, which are included. Regenerating those CSVs needs the
+model output of the experiment: the `csv` stage of `run_pipeline` for Figures 4,
+S5, S7 and S8, and `score_realisations` → `make_realisation_bars.py` for Figures
+3 and S4. Figure 5 reads the forecasts through `export_fan_data`.
+`make_realisation_bars.py` checks that realisation 1, scored by
+`score_realisations`, reproduces the pipeline's own
 `results/01-synth/r1/csv/rel_bars_synth.csv`.
 
 ### Figure files
@@ -121,6 +149,12 @@ bash src/plotting/make_tiff_figures.sh
 - [Figure S6](results/00-network/figures/FigS6.tif): daily multiplier applied to the air passenger travel matrix
 - [Figure S7](results/03-real-flight-scaled/figures/FigS7.tif): as Figure 4, air travel scaled by the observed decline
 - [Figure S8](results/03-real-flight-scaled/figures/FigS8.tif): as Figure S5, air travel scaled by the observed decline
+
+## Citation
+
+If you use this code or data, please cite the article above. The "Cite this
+repository" button on GitHub gives the reference in APA and BibTeX
+(from `CITATION.cff`).
 
 ## License
 
