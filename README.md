@@ -1,5 +1,10 @@
 # Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC_BY_4.0-lightgrey.svg)](LICENSE-DATA.md)
+[![MATLAB R2025b](https://img.shields.io/badge/MATLAB-R2025b-orange.svg)](#requirements)
+[![R 4.6](https://img.shields.io/badge/R-4.6-276DC3.svg)](#requirements)
+
 Code and data accompanying
 
 > Perini M, Yamana TK, Shaman J. *Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model.*
