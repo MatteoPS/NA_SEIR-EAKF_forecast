@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Third-party GIS metadata and layer files: excluded from the language statistics
+data/gis/** linguist-vendored
