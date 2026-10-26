@@ -52,7 +52,7 @@ Figure 1. The boundary `.shp` file is not included; see `gis/shape/README.md`.
 
 ## Sources and attribution
 
-Derived files in this folder are released under CC BY 4.0 (see `LICENSE`).
+Derived files in this folder are released under CC BY 4.0 (see `LICENSE-DATA.md`).
 They are built from the following third-party sources, which remain under
 their own terms:
 

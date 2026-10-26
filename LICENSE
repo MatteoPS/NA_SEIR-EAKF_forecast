@@ -1,6 +1,3 @@
-Code (everything under src/, run_pipeline.m, setup_paths.m)
------------------------------------------------------------
-
 MIT License
 
 Copyright (c) 2026 Matteo Perini, Teresa K. Yamana, Jeffrey Shaman
@@ -22,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
-Figures and derived data (results/, config/, data/)
----------------------------------------------------
-
-Copyright (c) 2026 Matteo Perini, Teresa K. Yamana, Jeffrey Shaman
-
-Licensed under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-
-The files in data/ are derived from third-party sources, which remain under
-their own terms; see "Sources and attribution" in data/README.md. The
-political boundary files in data/gis/shape/ are distributed under the terms
-stated there.

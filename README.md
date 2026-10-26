@@ -118,5 +118,6 @@ bash src/plotting/make_tiff_figures.sh
 
 ## License
 
-Code: MIT. Figures and derived data: CC BY 4.0. Third-party input data remain
-under their own terms; see `LICENSE` and `data/README.md`.
+Code: MIT ([`LICENSE`](LICENSE)). Figures and derived data: CC BY 4.0
+([`LICENSE-DATA.md`](LICENSE-DATA.md)). Third-party input data remain under their
+own terms; see [`data/README.md`](data/README.md).
