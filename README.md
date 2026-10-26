@@ -22,9 +22,10 @@ and scored on epidemic onset week.
   Computing toolboxes. The model step `src/model/integrate_model.cpp` is a MEX
   file: a binary for Apple silicon is included; elsewhere build it with
   `build_mex` (needs a C++ compiler, `mex -setup C++`).
-- R with `ggplot2`, `ggpattern`, `dplyr`, `patchwork`, `cowplot`, `viridis`,
-  `scales`, `reshape2`, `geosphere`, `sf`.
-- Python 3 with `numpy`.
+- R (4.6.0 used) with `ggplot2`, `ggpattern`, `dplyr`, `patchwork`, `cowplot`,
+  `viridis`, `scales`, `reshape2`, `geosphere`, `sf`:
+  `Rscript install_packages.R` installs the missing ones.
+- Python 3 with `numpy`: `pip install -r requirements.txt`.
 - ImageMagick 7 (`magick`) and Ghostscript, for the Figure 1 PNG and the TIFF
   figure files.
 
