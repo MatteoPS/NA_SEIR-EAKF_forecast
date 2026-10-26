@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model - code and data"
+type: software
+authors:
+  - family-names: Perini
+    given-names: Matteo
+    affiliation: "Columbia Climate School, Columbia University"
+  - family-names: Yamana
+    given-names: Teresa K.
+    affiliation: "Columbia Climate School, Columbia University"
+  - family-names: Shaman
+    given-names: Jeffrey
+    affiliation: "Columbia Climate School, Columbia University"
+repository-code: "https://github.com/MatteoPS/NA_SEIR-EAKF_forecast"
+license: MIT
+keywords:
+  - metapopulation model
+  - SEIR
+  - ensemble adjustment Kalman filter
+  - epidemic forecasting
+  - air travel
+  - COVID-19
+preferred-citation:
+  type: article
+  title: "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model"
+  authors:
+    - family-names: Perini
+      given-names: Matteo
+    - family-names: Yamana
+      given-names: Teresa K.
+    - family-names: Shaman
+      given-names: Jeffrey

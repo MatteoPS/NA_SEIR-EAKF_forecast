@@ -1,0 +1,81 @@
+group_id,label,target,metric,rel_val,n_samples,strain,flights,commuting,stochastic,capped
+nf_p_ls_pois,no commuting – no flight - lowest,onset100,mean_mae,1.000000,655.8,ls,nf,p,y,0
+f_p_ls_pois,no commuting – flight - lowest,onset100,mean_mae,0.948617,655.8,ls,f,p,y,0
+nf_n_ls_pois,commuting – no flight - lowest,onset100,mean_mae,0.777591,655.8,ls,nf,n,y,0
+f_n_ls_pois,commuting – flight - lowest,onset100,mean_mae,0.777045,655.8,ls,f,n,y,0
+nf_p_lo_pois,no commuting – no flight - low,onset100,mean_mae,1.000000,651.2,lo,nf,p,y,0
+f_p_lo_pois,no commuting – flight - low,onset100,mean_mae,0.896965,651.2,lo,f,p,y,0
+nf_n_lo_pois,commuting – no flight - low,onset100,mean_mae,0.684709,651.2,lo,nf,n,y,0
+f_n_lo_pois,commuting – flight - low,onset100,mean_mae,0.822221,651.2,lo,f,n,y,0
+nf_p_me_pois,no commuting – no flight - medium,onset100,mean_mae,1.000000,518.2,me,nf,p,y,0
+f_p_me_pois,no commuting – flight - medium,onset100,mean_mae,0.873348,518.2,me,f,p,y,0
+nf_n_me_pois,commuting – no flight - medium,onset100,mean_mae,0.634945,518.2,me,nf,n,y,0
+f_n_me_pois,commuting – flight - medium,onset100,mean_mae,0.606589,518.2,me,f,n,y,0
+nf_p_hi_pois,no commuting – no flight - high,onset100,mean_mae,1.000000,520.0,hi,nf,p,y,0
+f_p_hi_pois,no commuting – flight - high,onset100,mean_mae,0.878126,520.0,hi,f,p,y,0
+nf_n_hi_pois,commuting – no flight - high,onset100,mean_mae,0.698963,520.0,hi,nf,n,y,0
+f_n_hi_pois,commuting – flight - high,onset100,mean_mae,0.653283,520.0,hi,f,n,y,0
+nf_p_hs_pois,no commuting – no flight - highest,onset100,mean_mae,1.000000,400.3,hs,nf,p,y,0
+f_p_hs_pois,no commuting – flight - highest,onset100,mean_mae,0.904289,400.3,hs,f,p,y,0
+nf_n_hs_pois,commuting – no flight - highest,onset100,mean_mae,0.713556,400.3,hs,nf,n,y,0
+f_n_hs_pois,commuting – flight - highest,onset100,mean_mae,0.692202,400.3,hs,f,n,y,0
+nf_p_ls_pois,no commuting – no flight - lowest,onset100,mean_wis,1.000000,655.8,ls,nf,p,y,0
+f_p_ls_pois,no commuting – flight - lowest,onset100,mean_wis,0.930057,655.8,ls,f,p,y,0
+nf_n_ls_pois,commuting – no flight - lowest,onset100,mean_wis,0.750814,655.8,ls,nf,n,y,0
+f_n_ls_pois,commuting – flight - lowest,onset100,mean_wis,0.750177,655.8,ls,f,n,y,0
+nf_p_lo_pois,no commuting – no flight - low,onset100,mean_wis,1.000000,651.2,lo,nf,p,y,0
+f_p_lo_pois,no commuting – flight - low,onset100,mean_wis,0.904755,651.2,lo,f,p,y,0
+nf_n_lo_pois,commuting – no flight - low,onset100,mean_wis,0.819949,651.2,lo,nf,n,y,0
+f_n_lo_pois,commuting – flight - low,onset100,mean_wis,0.966147,651.2,lo,f,n,y,0
+nf_p_me_pois,no commuting – no flight - medium,onset100,mean_wis,1.000000,518.2,me,nf,p,y,0
+f_p_me_pois,no commuting – flight - medium,onset100,mean_wis,0.827701,518.2,me,f,p,y,0
+nf_n_me_pois,commuting – no flight - medium,onset100,mean_wis,0.607728,518.2,me,nf,n,y,0
+f_n_me_pois,commuting – flight - medium,onset100,mean_wis,0.589172,518.2,me,f,n,y,0
+nf_p_hi_pois,no commuting – no flight - high,onset100,mean_wis,1.000000,520.0,hi,nf,p,y,0
+f_p_hi_pois,no commuting – flight - high,onset100,mean_wis,0.805075,520.0,hi,f,p,y,0
+nf_n_hi_pois,commuting – no flight - high,onset100,mean_wis,0.568572,520.0,hi,nf,n,y,0
+f_n_hi_pois,commuting – flight - high,onset100,mean_wis,0.510406,520.0,hi,f,n,y,0
+nf_p_hs_pois,no commuting – no flight - highest,onset100,mean_wis,1.000000,400.3,hs,nf,p,y,0
+f_p_hs_pois,no commuting – flight - highest,onset100,mean_wis,0.836884,400.3,hs,f,p,y,0
+nf_n_hs_pois,commuting – no flight - highest,onset100,mean_wis,0.582872,400.3,hs,nf,n,y,0
+f_n_hs_pois,commuting – flight - highest,onset100,mean_wis,0.547507,400.3,hs,f,n,y,0
+nf_p_ls_pois,no commuting – no flight - lowest,onset150,mean_mae,1.000000,657.1,ls,nf,p,y,0
+f_p_ls_pois,no commuting – flight - lowest,onset150,mean_mae,0.976823,657.1,ls,f,p,y,0
+nf_n_ls_pois,commuting – no flight - lowest,onset150,mean_mae,0.840526,657.1,ls,nf,n,y,0
+f_n_ls_pois,commuting – flight - lowest,onset150,mean_mae,0.857536,657.1,ls,f,n,y,0
+nf_p_lo_pois,no commuting – no flight - low,onset150,mean_mae,1.000000,652.9,lo,nf,p,y,0
+f_p_lo_pois,no commuting – flight - low,onset150,mean_mae,0.941240,652.9,lo,f,p,y,0
+nf_n_lo_pois,commuting – no flight - low,onset150,mean_mae,0.742094,652.9,lo,nf,n,y,0
+f_n_lo_pois,commuting – flight - low,onset150,mean_mae,0.926598,652.9,lo,f,n,y,0
+nf_p_me_pois,no commuting – no flight - medium,onset150,mean_mae,1.000000,539.8,me,nf,p,y,0
+f_p_me_pois,no commuting – flight - medium,onset150,mean_mae,0.893791,539.8,me,f,p,y,0
+nf_n_me_pois,commuting – no flight - medium,onset150,mean_mae,0.694833,539.8,me,nf,n,y,0
+f_n_me_pois,commuting – flight - medium,onset150,mean_mae,0.675672,539.8,me,f,n,y,0
+nf_p_hi_pois,no commuting – no flight - high,onset150,mean_mae,1.000000,540.0,hi,nf,p,y,0
+f_p_hi_pois,no commuting – flight - high,onset150,mean_mae,0.896097,540.0,hi,f,p,y,0
+nf_n_hi_pois,commuting – no flight - high,onset150,mean_mae,0.750940,540.0,hi,nf,n,y,0
+f_n_hi_pois,commuting – flight - high,onset150,mean_mae,0.711477,540.0,hi,f,n,y,0
+nf_p_hs_pois,no commuting – no flight - highest,onset150,mean_mae,1.000000,417.3,hs,nf,p,y,0
+f_p_hs_pois,no commuting – flight - highest,onset150,mean_mae,0.915698,417.3,hs,f,p,y,0
+nf_n_hs_pois,commuting – no flight - highest,onset150,mean_mae,0.766904,417.3,hs,nf,n,y,0
+f_n_hs_pois,commuting – flight - highest,onset150,mean_mae,0.740105,417.3,hs,f,n,y,0
+nf_p_ls_pois,no commuting – no flight - lowest,onset150,mean_wis,1.000000,657.1,ls,nf,p,y,0
+f_p_ls_pois,no commuting – flight - lowest,onset150,mean_wis,0.967322,657.1,ls,f,p,y,0
+nf_n_ls_pois,commuting – no flight - lowest,onset150,mean_wis,0.795811,657.1,ls,nf,n,y,0
+f_n_ls_pois,commuting – flight - lowest,onset150,mean_wis,0.817860,657.1,ls,f,n,y,0
+nf_p_lo_pois,no commuting – no flight - low,onset150,mean_wis,1.000000,652.9,lo,nf,p,y,0
+f_p_lo_pois,no commuting – flight - low,onset150,mean_wis,0.928714,652.9,lo,f,p,y,0
+nf_n_lo_pois,commuting – no flight - low,onset150,mean_wis,0.839429,652.9,lo,nf,n,y,0
+f_n_lo_pois,commuting – flight - low,onset150,mean_wis,1.051183,652.9,lo,f,n,y,0
+nf_p_me_pois,no commuting – no flight - medium,onset150,mean_wis,1.000000,539.8,me,nf,p,y,0
+f_p_me_pois,no commuting – flight - medium,onset150,mean_wis,0.845926,539.8,me,f,p,y,0
+nf_n_me_pois,commuting – no flight - medium,onset150,mean_wis,0.640620,539.8,me,nf,n,y,0
+f_n_me_pois,commuting – flight - medium,onset150,mean_wis,0.624329,539.8,me,f,n,y,0
+nf_p_hi_pois,no commuting – no flight - high,onset150,mean_wis,1.000000,540.0,hi,nf,p,y,0
+f_p_hi_pois,no commuting – flight - high,onset150,mean_wis,0.826093,540.0,hi,f,p,y,0
+nf_n_hi_pois,commuting – no flight - high,onset150,mean_wis,0.621716,540.0,hi,nf,n,y,0
+f_n_hi_pois,commuting – flight - high,onset150,mean_wis,0.565419,540.0,hi,f,n,y,0
+nf_p_hs_pois,no commuting – no flight - highest,onset150,mean_wis,1.000000,417.3,hs,nf,p,y,0
+f_p_hs_pois,no commuting – flight - highest,onset150,mean_wis,0.852094,417.3,hs,f,p,y,0
+nf_n_hs_pois,commuting – no flight - highest,onset150,mean_wis,0.636336,417.3,hs,nf,n,y,0
+f_n_hs_pois,commuting – flight - highest,onset150,mean_wis,0.594985,417.3,hs,f,n,y,0

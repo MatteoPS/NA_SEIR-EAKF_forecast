@@ -1,0 +1,31 @@
+*.DS_Store
+*.asv
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.claude/
+
+# model output: too large for git, regenerate with run_pipeline
+results/**/*.mat
+results/**/*.log
+results/*/model_runs
+results/*/forecasts
+results/*/forecast_groups
+results/*/r*/model_runs
+results/*/r*/forecasts
+results/*/r*/forecast_groups
+results/**/fan_forecast_*.csv
+results/00-network/csv/tmp_all_but_CA_CA.csv
+
+# bundled truths (regenerate with make_truth_grouped_files)
+data/truths/all_truths_struct.mat
+
+# the shapefile geometry is downloaded separately (see data/gis/shape/README.md)
+data/gis/shape/**/*.shp
+
+# local setup, not part of the repository
+make_links.sh
+LOCAL_LINKS.md
+MANUSCRIPT_TODO.md

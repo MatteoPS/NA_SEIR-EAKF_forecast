@@ -1,0 +1,5 @@
+id,kind,description,run_ids,num_ens,realisations,seeds,prefixes,flight_scaling,paper_ref
+00-network,inputs,Air passenger and commuting networks - no model runs,none,0,1,none,none,none,Fig 1 / Fig 2 / Fig S1 / Fig S8
+01-synth,synth,35 synthetic truths x 4 model configurations - four realisations,1:140,150,4,run_id;9001;9002;9003,0804;seed9001;seed9002;seed9003,none,Fig 3 / Fig S2 / Fig S4 / Fig S6 / Fig S7
+02-real,real,Retrospective forecasts on reported COVID-19 cases - 4 model configurations,601:604,150,1,run_id,0805,none,Fig 4 / Fig 5 / Fig S3 / Fig S5
+03-real-flight-scaled,real,As 02-real with the air passenger travel matrix scaled by the observed decline in air travel,601:604,150,1,run_id,FS01,composite,Fig S7 / Fig S8
