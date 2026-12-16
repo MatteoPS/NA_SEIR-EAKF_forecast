@@ -7,7 +7,7 @@
 
 Code and data accompanying
 
-> Perini M, Yamana TK, Shaman J. *Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model.*
+> Perini M, Yamana TK, Shaman J. *Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model.* PLOS Computational Biology, in press.
 
 A stochastic metapopulation SEIR model of 96 locations in Canada, the United
 States and Mexico, coupled with an Ensemble Adjustment Kalman Filter (EAKF),
