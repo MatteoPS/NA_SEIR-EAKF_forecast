@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite the article below."
 title: "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model - code and data"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25300439
 date-released: 2026-12-16
 abstract: >-
   Code and data for a stochastic metapopulation SEIR model of 96 locations in

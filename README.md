@@ -1,5 +1,6 @@
 # Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25300439.svg)](https://doi.org/10.5281/zenodo.25300439)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC_BY_4.0-lightgrey.svg)](LICENSE-DATA.md)
 [![MATLAB R2025b](https://img.shields.io/badge/MATLAB-R2025b-orange.svg)](#requirements)
