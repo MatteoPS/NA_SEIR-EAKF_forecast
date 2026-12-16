@@ -35,7 +35,6 @@ keywords:
 preferred-citation:
   type: article
   journal: "PLOS Computational Biology"
-  status: in-press
   title: "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model"
   authors:
     - family-names: Perini
