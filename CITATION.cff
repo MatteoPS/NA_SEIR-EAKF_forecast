@@ -22,7 +22,7 @@ authors:
     affiliation: "Columbia Climate School, Columbia University"
   - family-names: Shaman
     given-names: Jeffrey
-    affiliation: "Columbia Climate School, Columbia University"
+    affiliation: "Columbia Climate School, Columbia University; Department of Environmental Health Sciences, Mailman School of Public Health, Columbia University"
 repository-code: "https://github.com/MatteoPS/NA_SEIR-EAKF_forecast"
 license: MIT
 keywords:
