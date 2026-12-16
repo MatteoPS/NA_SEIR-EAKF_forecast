@@ -2,9 +2,20 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the article below."
 title: "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model - code and data"
 type: software
+version: 1.0.0
+date-released: 2026-12-16
+abstract: >-
+  Code and data for a stochastic metapopulation SEIR model of 96 locations in
+  Canada, the United States and Mexico, coupled with an Ensemble Adjustment
+  Kalman Filter, with daily commuting and air passenger travel that can be
+  switched on and off independently. The model is run as a weekly forecasting
+  system on synthetic outbreaks and on reported COVID-19 incidence, and scored
+  on epidemic onset week. Code is released under the MIT License; figures and
+  derived data under CC BY 4.0 (see LICENSE-DATA.md).
 authors:
   - family-names: Perini
     given-names: Matteo
+    orcid: "https://orcid.org/0000-0002-9465-6216"
     affiliation: "Columbia Climate School, Columbia University"
   - family-names: Yamana
     given-names: Teresa K.
