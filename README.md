@@ -48,7 +48,7 @@ TARGET=onset100 Rscript src/plotting/plot_rel_bars_synth.R   # Figure 3
 TARGET=onset50 Rscript src/plotting/plot_rel_bars_real.R     # Figure 4
 ```
 
-Figures S2–S8 are redrawn the same way (commands under [Figures](#figures)).
+S2–S8 Figs are redrawn the same way (commands under [Figures](#figures)).
 Figure 1 also needs the boundary shapefile (see `data/gis/shape/README.md`), and
 Figure 5 needs the forecasts written by `run_pipeline`.
 
@@ -141,14 +141,14 @@ bash src/plotting/make_tiff_figures.sh
 - [Figure 3](results/01-synth/figures/Fig3.tif): relative forecast skill, synthetic truths
 - [Figure 4](results/02-real/figures/Fig4.tif): relative forecast skill, retrospective COVID-19 forecasts
 - [Figure 5](results/02-real/figures/Fig5.tif): forecast trajectories for Ontario, California and Estado de Mexico
-- [Figure S1](results/00-network/figures/FigS1.tif): gravity model fit
-- [Figure S2](results/01-synth/figures/FigS2.tif): synthetic outbreaks
-- [Figure S3](results/02-real/figures/FigS3.tif): reported weekly incidence
-- [Figure S4](results/01-synth/figures/FigS4.tif): as Figure 3, onset threshold of 150 cases per 100,000
-- [Figure S5](results/02-real/figures/FigS5.tif): as Figure 4, onset threshold of 100 cases per 100,000
-- [Figure S6](results/00-network/figures/FigS6.tif): daily multiplier applied to the air passenger travel matrix
-- [Figure S7](results/03-real-flight-scaled/figures/FigS7.tif): as Figure 4, air travel scaled by the observed decline
-- [Figure S8](results/03-real-flight-scaled/figures/FigS8.tif): as Figure S5, air travel scaled by the observed decline
+- [S1 Fig](results/00-network/figures/S1_Fig.tif): gravity model fit
+- [S2 Fig](results/01-synth/figures/S2_Fig.tif): synthetic outbreaks
+- [S3 Fig](results/02-real/figures/S3_Fig.tif): reported weekly incidence
+- [S4 Fig](results/01-synth/figures/S4_Fig.tif): as Figure 3, onset threshold of 150 cases per 100,000
+- [S5 Fig](results/02-real/figures/S5_Fig.tif): as Figure 4, onset threshold of 100 cases per 100,000
+- [S6 Fig](results/00-network/figures/S6_Fig.tif): daily multiplier applied to the air passenger travel matrix
+- [S7 Fig](results/03-real-flight-scaled/figures/S7_Fig.tif): as Figure 4, air travel scaled by the observed decline
+- [S8 Fig](results/03-real-flight-scaled/figures/S8_Fig.tif): as S5 Fig, air travel scaled by the observed decline
 
 ## Citation
 

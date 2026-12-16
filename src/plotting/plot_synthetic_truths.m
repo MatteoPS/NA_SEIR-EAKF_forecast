@@ -1,5 +1,5 @@
 function plot_synthetic_truths()
-%PLOT_SYNTHETIC_TRUTHS  Figure S2: weekly cases per 100,000 of the 35 synthetic truths.
+%PLOT_SYNTHETIC_TRUTHS  S2 Fig: weekly cases per 100,000 of the 35 synthetic truths.
 %
 %   plot_synthetic_truths()
 %

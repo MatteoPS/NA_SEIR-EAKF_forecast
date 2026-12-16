@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Bar heights and per-realisation points for the synthetic relative-skill figure
-(Figure 3, Figure S4).
+(Figure 3, S4 Fig).
 
 For every strain, configuration, onset threshold and metric:
 

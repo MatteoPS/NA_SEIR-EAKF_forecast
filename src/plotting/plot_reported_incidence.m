@@ -1,5 +1,5 @@
 function plot_reported_incidence()
-%PLOT_REPORTED_INCIDENCE  Figure S3: reported weekly incidence per 100,000.
+%PLOT_REPORTED_INCIDENCE  S3 Fig: reported weekly incidence per 100,000.
 %
 %   plot_reported_incidence()
 %

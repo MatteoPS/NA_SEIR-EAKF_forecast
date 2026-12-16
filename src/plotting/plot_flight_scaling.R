@@ -1,6 +1,6 @@
 # plot_flight_scaling.R
 #
-# Figure S6: the daily multiplier applied to the air passenger travel matrix P
+# S6 Fig: the daily multiplier applied to the air passenger travel matrix P
 # over the real-incidence window (20 Jan 2020 - 31 Mar 2021).
 #
 # Input : results/00-network/csv/flight_scaling.csv  (export_flight_scaling.m)

@@ -1,7 +1,7 @@
 # plot_rel_bars_synth.R
 #
 # Relative onset-forecast skill of the synthetic truth experiments (Figure 3 at
-# onset 100 per 100k, Figure S4 at onset 150).
+# onset 100 per 100k, S4 Fig at onset 150).
 #
 # Each bar is the median over the four realisations of the metric, averaged over
 # the weekly forecasts from 8 weeks before onset to the onset week and normalised
@@ -15,7 +15,7 @@
 # Output : results/01-synth/figures/rel_bars_synth_<target>.{pdf,png}
 #
 #   TARGET=onset100 Rscript src/plotting/plot_rel_bars_synth.R     # Figure 3
-#   TARGET=onset150 Rscript src/plotting/plot_rel_bars_synth.R     # Figure S4
+#   TARGET=onset150 Rscript src/plotting/plot_rel_bars_synth.R     # S4 Fig
 
 library(ggplot2)
 library(ggpattern)

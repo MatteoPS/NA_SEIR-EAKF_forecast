@@ -1,8 +1,8 @@
 # plot_air_flow_heatmap.R
 #
-# Figure 2 and Figure S1: merges the Canadian, Mexican and US air passenger
+# Figure 2 and S1 Fig: merges the Canadian, Mexican and US air passenger
 # tables into the annual non-directional travel matrix across the 96 locations,
-# fits the gravity model for intra-Canada travel (Figure S1), and draws the
+# fits the gravity model for intra-Canada travel (S1 Fig), and draws the
 # heatmap (Figure 2).
 #
 # Inputs : data/air_travel/*.csv

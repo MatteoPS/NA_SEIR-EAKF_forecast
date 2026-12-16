@@ -2,9 +2,9 @@
 #
 # Bar plots of the relative forecast skill for the real-incidence runs:
 #   Figure 4   TARGET=onset50                                   (02-real)
-#   Figure S5  TARGET=onset100                                  (02-real)
-#   Figure S7  TARGET=onset50  NASEIR_EXPERIMENT=03-real-flight-scaled
-#   Figure S8  TARGET=onset100 NASEIR_EXPERIMENT=03-real-flight-scaled
+#   S5 Fig  TARGET=onset100                                  (02-real)
+#   S7 Fig  TARGET=onset50  NASEIR_EXPERIMENT=03-real-flight-scaled
+#   S8 Fig  TARGET=onset100 NASEIR_EXPERIMENT=03-real-flight-scaled
 # Layout per target row (4 columns):
 #   Col 1: "all" window, mean_mae  — own y scale, y-axis shown, rotated
 #   Col 2: "all" window, mean_wis  — own y scale, y-axis hidden

@@ -3,14 +3,14 @@
 #
 # Converts every paper figure to a journal-ready TIFF (PLOS Computational Biology
 # figure requirements) and saves it next to its source file, named after the
-# figure label: Fig1.tif ... Fig5.tif, FigS1.tif ... FigS8.tif.
+# figure label: Fig1.tif ... Fig5.tif, S1_Fig.tif ... S8_Fig.tif.
 #
 #   width  <= 2250 px and height <= 2625 px at 300 dpi (7.5 x 8.75 in)
 #   RGB, 8 bit per channel, no alpha channel, one flattened page
 #   LZW compression, white background, excess white space trimmed and a
 #   2 pt (8 px) white border added
 #
-# The source is the vector PDF written by each plotting script. Figures S2 and S3
+# The source is the vector PDF written by each plotting script. S2 and S3 Figs
 # are drawn by MATLAB as 400-500 dpi PNGs, which are used directly.
 #
 # Needs ImageMagick 7 (`magick`) and Ghostscript (`gs`) on the PATH.
@@ -38,14 +38,14 @@ Fig2  | results/00-network/figures/Matrix-air-flow-tri2.pdf
 Fig3  | results/01-synth/figures/rel_bars_synth_onset100.pdf
 Fig4  | results/02-real/figures/rel_bars_real_onset50.pdf
 Fig5  | results/02-real/figures/fan_real_3states.pdf
-FigS1 | results/00-network/figures/GravitiyModel_loglog.pdf
-FigS2 | results/01-synth/figures/synthetic_truths_weekly.png
-FigS3 | results/02-real/figures/reported_incidence_weekly.png
-FigS4 | results/01-synth/figures/rel_bars_synth_onset150.pdf
-FigS5 | results/02-real/figures/rel_bars_real_onset100.pdf
-FigS6 | results/00-network/figures/flight_scaling.pdf
-FigS7 | results/03-real-flight-scaled/figures/rel_bars_real_onset50.pdf
-FigS8 | results/03-real-flight-scaled/figures/rel_bars_real_onset100.pdf
+S1_Fig | results/00-network/figures/GravitiyModel_loglog.pdf
+S2_Fig | results/01-synth/figures/synthetic_truths_weekly.png
+S3_Fig | results/02-real/figures/reported_incidence_weekly.png
+S4_Fig | results/01-synth/figures/rel_bars_synth_onset150.pdf
+S5_Fig | results/02-real/figures/rel_bars_real_onset100.pdf
+S6_Fig | results/00-network/figures/flight_scaling.pdf
+S7_Fig | results/03-real-flight-scaled/figures/rel_bars_real_onset50.pdf
+S8_Fig | results/03-real-flight-scaled/figures/rel_bars_real_onset100.pdf
 "
 
 fit_w=$((MAX_W - 2 * BORDER))

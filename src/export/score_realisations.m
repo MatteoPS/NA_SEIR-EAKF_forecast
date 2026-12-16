@@ -12,7 +12,7 @@ function score_realisations(experiment, realisations)
 %
 % with columns file, realisation, truth, config, target, bin, n, sum_mae,
 % sum_wis, sum_cens, sum_members. This is the input to make_realisation_bars.py
-% (Figure 3, Figure S4).
+% (Figure 3, S4 Fig).
 %
 % The arithmetic reproduces the pipeline: onset from weekly incidence per 100k
 % as in make_forecast_metrics, members that never reach onset right-censored at
