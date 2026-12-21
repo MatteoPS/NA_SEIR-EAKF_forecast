@@ -137,19 +137,19 @@ LZW compression) are made from the files above and saved next to them:
 bash src/plotting/make_tiff_figures.sh
 ```
 
-- [Figure 1](results/00-network/figures/Fig1.tif): commuting and air passenger travel networks
-- [Figure 2](results/00-network/figures/Fig2.tif): annual air passenger travel matrix
-- [Figure 3](results/01-synth/figures/Fig3.tif): relative forecast skill, synthetic truths
-- [Figure 4](results/02-real/figures/Fig4.tif): relative forecast skill, retrospective COVID-19 forecasts
-- [Figure 5](results/02-real/figures/Fig5.tif): forecast trajectories for Ontario, California and Estado de Mexico
-- [S1 Fig](results/00-network/figures/S1_Fig.tif): gravity model fit
-- [S2 Fig](results/01-synth/figures/S2_Fig.tif): synthetic outbreaks
-- [S3 Fig](results/02-real/figures/S3_Fig.tif): reported weekly incidence
-- [S4 Fig](results/01-synth/figures/S4_Fig.tif): as Figure 3, onset threshold of 150 cases per 100,000
-- [S5 Fig](results/02-real/figures/S5_Fig.tif): as Figure 4, onset threshold of 100 cases per 100,000
-- [S6 Fig](results/00-network/figures/S6_Fig.tif): daily multiplier applied to the air passenger travel matrix
-- [S7 Fig](results/03-real-flight-scaled/figures/S7_Fig.tif): as Figure 4, air travel scaled by the observed decline
-- [S8 Fig](results/03-real-flight-scaled/figures/S8_Fig.tif): as S5 Fig, air travel scaled by the observed decline
+- [Figure 1](results/00-network/figures/Fig1.pdf): commuting and air passenger travel networks
+- [Figure 2](results/00-network/figures/Fig2.pdf): annual air passenger travel matrix
+- [Figure 3](results/01-synth/figures/Fig3.pdf): relative forecast skill, synthetic truths
+- [Figure 4](results/02-real/figures/Fig4.pdf): relative forecast skill, retrospective COVID-19 forecasts
+- [Figure 5](results/02-real/figures/Fig5.pdf): forecast trajectories for Ontario, California and Estado de Mexico
+- [S1 Fig](results/00-network/figures/S1_Fig.pdf): gravity model fit
+- [S2 Fig](results/01-synth/figures/S2_Fig.pdf): synthetic outbreaks
+- [S3 Fig](results/02-real/figures/S3_Fig.pdf): reported weekly incidence
+- [S4 Fig](results/01-synth/figures/S4_Fig.pdf): as Figure 3, onset threshold of 150 cases per 100,000
+- [S5 Fig](results/02-real/figures/S5_Fig.pdf): as Figure 4, onset threshold of 100 cases per 100,000
+- [S6 Fig](results/00-network/figures/S6_Fig.pdf): daily multiplier applied to the air passenger travel matrix
+- [S7 Fig](results/03-real-flight-scaled/figures/S7_Fig.pdf): as Figure 4, air travel scaled by the observed decline
+- [S8 Fig](results/03-real-flight-scaled/figures/S8_Fig.pdf): as S5 Fig, air travel scaled by the observed decline
 
 ## Citation
 
