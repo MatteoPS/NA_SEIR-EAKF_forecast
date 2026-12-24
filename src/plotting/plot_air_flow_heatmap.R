@@ -481,10 +481,10 @@ heat_plot_tri2 <- ggplot(air_melted_tri2, aes(x = Destination, y = Origin, fill 
   ) +
   # nudge_x = -0.5 pushes text to the left edge; hjust = 1 right-aligns the text to end at that edge
   geom_text(data = diag_labels2, aes(x = Destination, y = Origin, label = Label), 
-            inherit.aes = FALSE, nudge_x = -0.5, hjust = 1, size = 2) +
+            inherit.aes = FALSE, nudge_x = -0.5, hjust = 1, size = 1.75) +
   theme_minimal() +
   theme(
-    axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5, size = 6), 
+    axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5, size = 5), 
     axis.text.y = element_blank(),   
     axis.ticks.y = element_blank(),  
     axis.title = element_blank(),
