@@ -489,7 +489,7 @@ heat_plot_tri2 <- ggplot(air_melted_tri2, aes(x = Destination, y = Origin, fill 
     axis.ticks.y = element_blank(),  
     axis.title = element_blank(),
     plot.title = element_text(face = "bold", hjust = 0.5),
-    legend.position = "right",
+    legend.position = "inside", legend.position.inside = c(0.12, 0.75),
     panel.grid = element_blank(),
     # Swapped margin space to the left side (100) so the bottom-left label isn't clipped
     plot.margin = margin(10, 10, 10, 100) 
